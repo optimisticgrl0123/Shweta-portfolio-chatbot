@@ -72,7 +72,6 @@ export default function Overlay({ scrollYProgress }: { scrollYProgress: MotionVa
             <Section
                 text="Shweta Singh."
                 subText="AI/ML Engineer"
-                image="/profile.jpg"
                 align="center"
                 start={0.05}
                 end={0.2}
